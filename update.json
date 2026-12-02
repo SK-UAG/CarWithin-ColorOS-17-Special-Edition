@@ -1,0 +1,8 @@
+{
+  "versionCode": 61,
+  "versionName": "1.0.60",
+  "apk": "https://gitee.com/hualala02/CarWithin-Judy/releases/download/v1.0.60/CarWithin-1.0.60-release.apk",
+  "sha256": "53f087aa50804e112d9fb8199d4a8744cadedbebcdf8eafad3b9865880fa04d6",
+  "notes": "诊断页新增「清空日志」，可删除落盘日志并清空连接日志",
+  "force": false
+}

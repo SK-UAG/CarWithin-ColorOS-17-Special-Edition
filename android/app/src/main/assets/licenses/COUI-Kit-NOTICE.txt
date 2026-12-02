@@ -1,0 +1,18 @@
+COUI-Kit
+========
+
+Version: 0.0.1-alpha24
+Project: https://github.com/ItosEO/COUI-Kit
+Maven:   io.github.itoseo:coui
+
+COUI-Kit is a Jetpack Compose component and visual-effect library that
+reproduces the OPPO ColorOS 17 (COUI) design language. CarWithin uses its
+Menu component for the ColorOS-style dropdown (page dimming, anchored
+panel, spring motion), plus its menu backdrop/material pipeline.
+
+License: Mozilla Public License 2.0 (MPL-2.0)
+         https://www.mozilla.org/en-US/MPL/2.0/
+
+The library is consumed as an unmodified binary dependency. Source code is
+available at the project URL above. This application does not modify or
+relicense any MPL-2.0 covered file.
